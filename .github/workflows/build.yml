@@ -20,7 +20,7 @@ jobs:
       - name: Install the 32-bit MinGW cross-compiler (hook.dll + berkutx_loader.exe target Win x86)
         run: sudo apt-get update && sudo apt-get install -y g++-mingw-w64-i686
 
-      - uses: actions/setup-dotnet@9a946fdbd5fb07b82b2f5a4466058b876ab72bb2  # v5.3.0 (SHA-pinned)
+      - uses: actions/setup-dotnet@26b0ec14cb23fa6904739307f278c14f94c95bf1  # v5.3.0 (SHA-pinned)
         with:
           dotnet-version: '8.0.x'
 
