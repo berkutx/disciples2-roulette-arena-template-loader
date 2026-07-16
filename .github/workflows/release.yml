@@ -38,7 +38,7 @@ jobs:
           "$((Get-FileHash $zip -Algorithm SHA256).Hash)  $zip" | Out-File "$zip.sha256" -Encoding ascii
 
       - name: Publish release
-        uses: softprops/action-gh-release@b4309332981a82ec1c5618f44dd2e27cc8bfbfda  # v3.0.0 (SHA-pinned)
+        uses: softprops/action-gh-release@3d0d9888cb7fd7b750713d6e236d1fcb99157228  # v3.0.0 (SHA-pinned)
         with:
           files: |
             disciples2-roulette-arena-template-loader-*.zip
